@@ -1,0 +1,28 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application>
+        <meta-data
+            android:name="GETUI_APPID"
+            android:value="${GETUI_APPID}"
+            tools:replace="android:value" />
+
+        <service
+            android:name="com.diandeng.capacitor.getui.GetuiIntentService"
+            android:exported="false" />
+
+        <service
+            android:name="com.diandeng.capacitor.getui.GetuiPushService"
+            android:exported="false"
+            android:label="PushService"
+            android:process=":pushservice" />
+    </application>
+
+    <queries>
+        <intent>
+            <action android:name="com.getui.sdk.action" />
+        </intent>
+    </queries>
+</manifest>

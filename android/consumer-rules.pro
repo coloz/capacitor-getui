@@ -1,0 +1,8 @@
+-keep class com.diandeng.capacitor.getui.GetuiIntentService { *; }
+-keep class com.diandeng.capacitor.getui.GetuiPushService { *; }
+-keep class com.igexin.** { *; }
+-keep class com.getui.** { *; }
+-keep class com.g.gysdk.** { *; }
+-dontwarn com.igexin.**
+-dontwarn com.getui.**
+-dontwarn com.g.gysdk.**
